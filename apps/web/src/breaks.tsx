@@ -55,6 +55,18 @@ function SignOff({ assetId, item, onDone }: { assetId: string; item: Break; onDo
           className={`${inputClass} h-auto py-1.5`}
         />
       </Field>
+      <p className="text-xs text-muted">
+        Unsure which to choose? The{" "}
+        <a
+          href="https://github.com/useconcord/concord/blob/main/docs/reviewing-breaks.md"
+          target="_blank"
+          rel="noreferrer"
+          className="font-medium text-accent hover:underline"
+        >
+          guide to reviewing and signing off breaks
+        </a>{" "}
+        explains each break type and what acknowledge, resolve and reopen mean.
+      </p>
       {error && <ErrorNote message={error} />}
       <div className="flex flex-wrap gap-2">
         <Button busy={busy} onClick={() => void save("acknowledged")}>

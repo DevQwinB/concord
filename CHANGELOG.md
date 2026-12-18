@@ -49,6 +49,9 @@ Everything to date; Concord's history begins 2026-10 with the commits below.
 
 ### Added
 
+- A guide to reviewing and signing off breaks, [`docs/reviewing-breaks.md`](./docs/reviewing-breaks.md):
+  what each break type means, its usual causes and what to do first, and which status to choose.
+  The sign-off panel on the dashboard now links to it.
 - Archive a generated audit pack (#580): `POST /api/assets/:id/audit-packs` stores the pack's
   exact JSON bytes (compressed) with its digest, period, author and time;
   `GET /api/assets/:id/audit-packs` lists them and `GET /api/assets/:id/audit-packs/:packId`
