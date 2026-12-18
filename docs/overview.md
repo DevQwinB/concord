@@ -30,6 +30,9 @@ practice script), and the rules for proposals that would add signing are in
 - **Controls:** a freeze, authorisation or clawback with no instruction issued in the 72 hours
   before it, and an instruction that was never executed.
 
+  See [`docs/controls-tab.md`](./controls-tab.md) for the instruction file, how an instruction is matched
+  to an action, and what the tab cannot see.
+
 A break can be acknowledged or resolved with a note. The sign-off holds only while the figures it
 was written against are unchanged; if the break moves, it reopens. See
 [`docs/signoff.md`](./signoff.md) for what a note is attached to, what the fingerprint captures
